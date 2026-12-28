@@ -42,7 +42,7 @@ Welcome to my GitHub profile! I'm a Computer Science Engineering student at **GI
 ## 🤝 Connect With Me
 
 - 📧 Email: adityareddy123104@gmail.com
-- 💻 GitHub: [YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- 💻 GitHub:https://github.com/adityaredddy06
 
 ---
 
